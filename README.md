@@ -1,50 +1,69 @@
-# EatHealthy
+<div align="center">
 
-Modern health-tech web application for faculty evaluators and tech professionals. Built with React + Vite, Tailwind CSS, Firebase Authentication, Recharts, and Framer Motion.
+# 🥗 EatHealthy — Health & Nutrition Management System
 
-## Features
-- Premium glassmorphism UI with soft gradients, rounded cards, and interactive micro-animations
-- Split-screen Login & Sign Up with floating labels and password visibility toggle
-- Real-time validation, password strength indicator, and mismatch warning
-- Firebase Email/Password and Google OAuth (secure popup)
-- Auto-created user profile (Firestore)
-- Dashboard with hydration animation, calorie progress, macro ring indicators, weight trend chart, and AI insights
-- Toast notifications, loading skeletons, smooth number counters, and page transitions
+**Modern health-tech web application built with React, Vite, TypeScript, Tailwind CSS, Firebase Authentication, Firestore, Recharts, and Framer Motion.**
+
+![React](https://img.shields.io/badge/React-Vite-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-Frontend-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-Styling-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-Auth_%26_Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Framer Motion](https://img.shields.io/badge/Framer_Motion-Animations-0055FF?style=for-the-badge&logo=framer&logoColor=white)
+
+</div>
+
+---
+
+## Table of Contents
+- [Overview](#overview)
+- [Key Features](#key-features)
+- [Tech Stack](#tech-stack)
+- [Project Structure](#project-structure)
+- [Local Setup & Installation](#local-setup--installation)
+- [Firebase Deployment & Security Rules](#firebase-deployment--security-rules)
+- [Notes](#notes)
+
+---
+
+## Overview
+
+**EatHealthy** is a responsive health and nutrition tracking web application designed with a modern glassmorphism interface, real-time authentication, automated user profile provisioning, and interactive data visualizations for calories, macronutrients, hydration, and weight trends.
+
+---
+
+## Key Features
+
+- **Glassmorphism UI & Micro-Interactions:** Soft gradients, rounded cards, smooth number counters, loading skeletons, toast notifications, and fluid page transitions powered by Framer Motion.
+- **Split-Screen Authentication:** Clean Login and Sign Up flows featuring floating labels, password visibility toggles, real-time input validation, password strength indicators, and password mismatch warnings.
+- **Firebase Auth & Auto-Profile Creation:** Supports Email/Password sign-in and Google OAuth (secure popup), automatically initializing a user profile document in Cloud Firestore upon registration.
+- **Interactive Health Dashboard:** Tracks daily hydration with animated indicators, calorie progress, macronutrient ring charts, historical weight trend charts, and AI-driven wellness insights.
+
+---
 
 ## Tech Stack
-- React + Vite + TypeScript
-- Tailwind CSS + CSS variables
-- Firebase Authentication + Firestore
-- Recharts
-- Framer Motion
-- Lucide Icons
 
-## Setup
-1. Install dependencies:
-   - `npm install`
-2. Add Firebase config:
-   - Run `npm run env:setup` to generate `.env`
-   - Or manually copy `.env.example` to `.env` and fill in keys
-3. Run the app:
-   - `npm run dev`
+| Layer / Category | Technologies |
+| :--- | :--- |
+| **Frontend Framework** | React, Vite, TypeScript |
+| **Styling & Icons** | Tailwind CSS, CSS Variables, Lucide Icons |
+| **Animations** | Framer Motion |
+| **Data Visualization** | Recharts |
+| **Backend & Auth** | Firebase Authentication (Email/Password & Google OAuth), Cloud Firestore |
+
+---
 
 ## Project Structure
-- `src/pages` – Login, Signup, Dashboard
-- `src/components` – UI building blocks
-- `src/context` – Auth and Toast providers
-- `src/lib` – Firebase setup
-- `src/data` – Dashboard data
-- `src/hooks` – Password strength helpers
 
-## Notes
-- Unsplash images are used for real food photography.
-- The UI is responsive and optimized for desktop and mobile.
-
-## Firestore Rules
-- See `firestore.rules` for user profile access control.
-
-## Firebase Deploy
-1. Update `.firebaserc` with your Firebase project ID.
-2. Build the app: `npm run build`
-3. Deploy hosting: `npm run firebase:deploy:hosting`
-4. Deploy rules: `npm run firebase:deploy:rules`
+```text
+eathealthy-health-nutrition-management-system/
+├── src/
+│   ├── pages/              # Login, Signup, and Dashboard views
+│   ├── components/         # Reusable UI building blocks and charts
+│   ├── context/            # Auth and Toast state providers
+│   ├── lib/                # Firebase initialization and configuration
+│   ├── data/               # Dashboard datasets and nutrition metrics
+│   └── hooks/              # Custom hooks (including password strength helpers)
+├── firestore.rules         # Firestore user profile access control rules
+├── .firebaserc             # Firebase project configuration
+├── .env.example            # Environment variable template
+└── package.json            # Project scripts and dependencies
